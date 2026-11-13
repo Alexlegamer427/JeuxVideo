@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cubxgc1u1rdn5"]
+
+[ext_resource type="Texture2D" uid="uid://byayhsney2ma" path="res://assets/sprite/tools/Tools_All.png" id="1_hck01"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qd68v"]
+radius = 7.0
+height = 46.626774
+
+[node name="Hoe" type="Node2D" unique_id=297218049]
+scale = Vector2(0.5, 0.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=202192704]
+texture = ExtResource("1_hck01")
+hframes = 15
+vframes = 4
+frame = 17
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2044779459]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=391680617]
+position = Vector2(1, -1)
+rotation = 0.763448
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_qd68v")

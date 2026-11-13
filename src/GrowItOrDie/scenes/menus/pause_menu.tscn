@@ -2,19 +2,17 @@
 
 [ext_resource type="Script" uid="uid://4jk854ecao2f" path="res://scripts/menus/pause_menu.gd" id="1_fwndu"]
 
-[node name="PauseMenu" type="CanvasLayer" unique_id=1797147029]
+[node name="PauseMenu" type="Control" unique_id=191127876]
 process_mode = 3
-script = ExtResource("1_fwndu")
-
-[node name="Root" type="Control" parent="." unique_id=70376198]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_fwndu")
 
-[node name="Dim" type="ColorRect" parent="Root" unique_id=1123430691]
+[node name="Dim" type="ColorRect" parent="." unique_id=1123430691]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,7 +21,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(1, 1, 1, 0.09019608)
 
-[node name="CenterContainer" type="CenterContainer" parent="Root" unique_id=1603962481]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1603962481]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,23 +29,23 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Root/CenterContainer" unique_id=979890339]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=979890339]
 layout_mode = 2
 
-[node name="ResumeButton" type="Button" parent="Root/CenterContainer/VBoxContainer" unique_id=533639871]
+[node name="ResumeButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=533639871]
 unique_name_in_owner = true
 layout_mode = 2
 focus_neighbor_bottom = NodePath("../OptionsButton")
 text = "Reprendre"
 
-[node name="OptionsButton" type="Button" parent="Root/CenterContainer/VBoxContainer" unique_id=747815916]
+[node name="OptionsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=747815916]
 unique_name_in_owner = true
 layout_mode = 2
 focus_neighbor_top = NodePath("../ResumeButton")
 focus_neighbor_bottom = NodePath("../MainMenuButton")
 text = "Options (WIP)"
 
-[node name="MainMenuButton" type="Button" parent="Root/CenterContainer/VBoxContainer" unique_id=895986387]
+[node name="MainMenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=895986387]
 unique_name_in_owner = true
 layout_mode = 2
 focus_neighbor_top = NodePath("../OptionsButton")

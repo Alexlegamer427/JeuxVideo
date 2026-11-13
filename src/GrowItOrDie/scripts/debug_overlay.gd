@@ -39,6 +39,8 @@ func _player() -> CharacterBody2D:
 
 
 func _build_text() -> String:
+	if not player :
+		return "No player detected"
 	var lines := PackedStringArray([
 		"FPS : %d" % Engine.get_frames_per_second(),
 		"Frame : %.2f ms" % (Performance.get_monitor(Performance.TIME_PROCESS) * 1000.0),

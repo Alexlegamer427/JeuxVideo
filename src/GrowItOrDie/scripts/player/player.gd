@@ -1,8 +1,9 @@
 class_name Player
 extends CharacterBody2D
 
-const SPEED := 90.0
+@onready var outil: Node2D = $Hand/Tool
 
+const SPEED := 90.0
 var facing := Vector2.DOWN   
 
 func _ready() -> void:

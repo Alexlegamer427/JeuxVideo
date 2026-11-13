@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="CropData" format=3 uid="uid://df7h43ftdm8hw"]
+
+[ext_resource type="Script" uid="uid://dffo03qt27rgp" path="res://scenes/crops/crop_data.gd" id="1_oug3e"]
+
+[resource]
+script = ExtResource("1_oug3e")
+nom = "pumpkin"
