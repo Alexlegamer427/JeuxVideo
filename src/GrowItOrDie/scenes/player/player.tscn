@@ -6,7 +6,6 @@
 [ext_resource type="Script" uid="uid://dj37ff4mo75jv" path="res://scripts/player/player_idle.gd" id="3_qhqgy"]
 [ext_resource type="Script" uid="uid://mlpu3o54ishc" path="res://scripts/player/player_run.gd" id="4_dqkch"]
 [ext_resource type="Script" uid="uid://bmxcd2xhy2pqk" path="res://scripts/player/player_attack.gd" id="5_qlg0r"]
-[ext_resource type="PackedScene" uid="uid://cubxgc1u1rdn5" path="res://scenes/hoe.tscn" id="7_0owmy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u8vuu"]
 size = Vector2(11.386737, 21.20641)
@@ -353,10 +352,3 @@ zoom = Vector2(3.5, 3.5)
 
 [node name="Hand" type="Marker2D" parent="." unique_id=2143068595]
 visible = false
-
-[node name="Tool" type="Node2D" parent="Hand" unique_id=482890398]
-
-[node name="Hoe" parent="Hand/Tool" unique_id=297218049 instance=ExtResource("7_0owmy")]
-position = Vector2(1.9220481, -9.23611)
-rotation = -0.4942407
-scale = Vector2(0.49999997, 0.49999997)

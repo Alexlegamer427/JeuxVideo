@@ -3,4 +3,6 @@
 [ext_resource type="FontFile" uid="uid://clwg7hhqfv61c" path="res://assets/font/Fraunces/static/Fraunces_72pt_SuperSoft-Light.ttf" id="1_64u0w"]
 
 [resource]
+line_spacing = 1.0
 font = ExtResource("1_64u0w")
+font_size = 11

@@ -10,8 +10,8 @@ script = ExtResource("1_ejveh")
 
 [node name="CropSprite" type="Sprite2D" parent="." unique_id=2109660967]
 texture = ExtResource("2_ejveh")
-hframes = 6
-vframes = 26
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1442384906]
 

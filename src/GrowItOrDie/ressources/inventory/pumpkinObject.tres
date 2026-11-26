@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d1ldpupdb45c0"]
+
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="1_4rl0o"]
+[ext_resource type="Texture2D" uid="uid://cqygg0iqjyxkn" path="res://assets/sprite/crops/individual_crops_16.16/05_pumpkin/pumpkin_produce_golden.png" id="1_s11xb"]
+
+[resource]
+script = ExtResource("1_4rl0o")
+nom = "Pumkin"
+icone = ExtResource("1_s11xb")
+metadata/_custom_type_script = "uid://b82lr7gpupx6k"

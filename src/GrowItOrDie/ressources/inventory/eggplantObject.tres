@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d06aw18e8ak5n"]
+
+[ext_resource type="Texture2D" uid="uid://d170x0blwfx5q" path="res://assets/sprite/crops/individual_crops_16.16/16_eggplant/eggplant_produce_normal.png" id="1_0plep"]
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="1_2687f"]
+
+[resource]
+script = ExtResource("1_2687f")
+nom = "Eggplant"
+icone = ExtResource("1_0plep")
+metadata/_custom_type_script = "uid://b82lr7gpupx6k"

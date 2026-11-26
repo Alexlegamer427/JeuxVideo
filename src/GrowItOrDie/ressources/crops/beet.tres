@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CropData" format=3 uid="uid://dy1ayf7rukbxd"]
+
+[ext_resource type="Script" uid="uid://dffo03qt27rgp" path="res://scripts/crops/crop_data.gd" id="1_1x13m"]
+[ext_resource type="Resource" uid="uid://cpsy7oiq4cdxl" path="res://ressources/inventory/seedBeet.tres" id="1_nyj4m"]
+[ext_resource type="Resource" uid="uid://cj5theijxk2bq" path="res://ressources/inventory/beetObjet.tres" id="2_hodig"]
+[ext_resource type="Texture2D" uid="uid://dvfl240o3sxb3" path="res://assets/sprite/crops/full_spritesheets/cozy_harvest_complete_sheet.png" id="2_uk84l"]
+
+[resource]
+script = ExtResource("1_1x13m")
+nom = "beet"
+spritesheet = ExtResource("2_uk84l")
+nb_stades = 5
+ligne = 2
+graine = ExtResource("1_nyj4m")
+recolte = ExtResource("2_hodig")
+metadata/_custom_type_script = "uid://dffo03qt27rgp"

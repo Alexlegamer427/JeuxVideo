@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://efjqfy7r58ea"]
+
+[ext_resource type="Texture2D" uid="uid://baqokex15xkwt" path="res://assets/sprite/crops/individual_crops_16.16/05_pumpkin/pumpkin_seeds_icon.png" id="1_a4epb"]
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="1_brp56"]
+
+[resource]
+script = ExtResource("1_brp56")
+nom = "Pumkin Seed"
+icone = ExtResource("1_a4epb")
+metadata/_custom_type_script = "uid://b82lr7gpupx6k"

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://pg2y68vkduia"]
+
+[ext_resource type="LabelSettings" uid="uid://kf2bjjs8nmd" path="res://ressources/labels/Title_label.tres" id="1_431jx"]
+[ext_resource type="Texture2D" uid="uid://bufsxmc16eax3" path="res://assets/sprite/crops/individual_crops_16.16/14_potato/potato_withered.png" id="1_d3du2"]
+[ext_resource type="Script" uid="uid://dr45ifif13id8" path="res://scripts/inventory/slot/slot.gd" id="1_h3rvi"]
+
+[node name="Slot" type="PanelContainer" unique_id=789594064]
+custom_minimum_size = Vector2(40, 20)
+custom_maximum_size = Vector2(100, 100)
+anchors_preset = -1
+anchor_right = 0.065000005
+anchor_bottom = 0.112
+offset_right = -34.880005
+offset_bottom = -52.576004
+scale = Vector2(1.8577507, 3.632285)
+script = ExtResource("1_h3rvi")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=175262271]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("1_d3du2")
+
+[node name="Amount" type="Label" parent="." unique_id=187772202]
+unique_name_in_owner = true
+layout_mode = 2
+text = "99"
+label_settings = ExtResource("1_431jx")
+horizontal_alignment = 2
+vertical_alignment = 2

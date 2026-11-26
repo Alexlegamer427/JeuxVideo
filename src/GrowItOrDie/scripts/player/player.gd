@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-@onready var outil: Node2D = $Hand/Tool
+#@onready var outil: Node2D = $Hand/Tool
 
 const SPEED := 90.0
 var facing := Vector2.DOWN   

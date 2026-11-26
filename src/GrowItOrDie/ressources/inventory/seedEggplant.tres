@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bx45sfdrb6xif"]
+
+[ext_resource type="Texture2D" uid="uid://1fnmjcf0su2c" path="res://assets/sprite/crops/individual_crops_16.16/07_lettuce/lettuce_seeds_icon.png" id="1_5fql8"]
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="1_yy65w"]
+
+[resource]
+script = ExtResource("1_yy65w")
+nom = "Eggplant Seed"
+icone = ExtResource("1_5fql8")
+metadata/_custom_type_script = "uid://b82lr7gpupx6k"

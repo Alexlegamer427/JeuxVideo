@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cpsy7oiq4cdxl"]
+
+[ext_resource type="Texture2D" uid="uid://3whtlxwff46s" path="res://assets/sprite/crops/individual_crops_16.16/15_garlic/garlic_seeds_icon.png" id="1_jh8br"]
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="1_mfcmh"]
+
+[resource]
+script = ExtResource("1_mfcmh")
+nom = "Beet seed"
+icone = ExtResource("1_jh8br")
+metadata/_custom_type_script = "uid://b82lr7gpupx6k"

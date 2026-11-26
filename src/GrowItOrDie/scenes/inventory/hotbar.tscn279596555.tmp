@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bppbqq3yccyds"]
+
+[ext_resource type="Script" uid="uid://bit6hu35w88sn" path="res://scripts/inventory/hotbar.gd" id="1_4sxo1"]
+[ext_resource type="PackedScene" uid="uid://pg2y68vkduia" path="res://scenes/inventory/slot/slot.tscn" id="1_rekbt"]
+
+[node name="Hotbar" type="Control" unique_id=414094770]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4sxo1")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=794178128]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.38700002
+anchor_top = 0.938
+anchor_right = 0.61300004
+anchor_bottom = 1.011
+offset_left = 0.17596436
+offset_top = 0.17596436
+offset_right = -0.17602539
+offset_bottom = -7.1280518
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Slot2" parent="HBoxContainer" unique_id=411235576 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot6" parent="HBoxContainer" unique_id=1459998655 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot5" parent="HBoxContainer" unique_id=979318264 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot3" parent="HBoxContainer" unique_id=274269646 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot4" parent="HBoxContainer" unique_id=868022424 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot" parent="HBoxContainer" unique_id=2013405143 instance=ExtResource("1_rekbt")]
+layout_mode = 2

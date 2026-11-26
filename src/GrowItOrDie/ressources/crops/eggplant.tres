@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CropData" format=3 uid="uid://bpmeftridih1u"]
+
+[ext_resource type="Resource" uid="uid://bx45sfdrb6xif" path="res://ressources/inventory/seedEggplant.tres" id="1_dw4mh"]
+[ext_resource type="Script" uid="uid://dffo03qt27rgp" path="res://scripts/crops/crop_data.gd" id="1_gwdqt"]
+[ext_resource type="Resource" uid="uid://d06aw18e8ak5n" path="res://ressources/inventory/eggplantObject.tres" id="2_e8gky"]
+[ext_resource type="Texture2D" uid="uid://dvfl240o3sxb3" path="res://assets/sprite/crops/full_spritesheets/cozy_harvest_complete_sheet.png" id="2_t7rcm"]
+
+[resource]
+script = ExtResource("1_gwdqt")
+nom = "eggplant"
+spritesheet = ExtResource("2_t7rcm")
+nb_stades = 5
+ligne = 1
+graine = ExtResource("1_dw4mh")
+recolte = ExtResource("2_e8gky")
+metadata/_custom_type_script = "uid://dffo03qt27rgp"

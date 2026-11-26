@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bbvejhm2d0d8c"]
+
+[ext_resource type="Script" uid="uid://200gwrb2b1sa" path="res://scripts/enemy/enemy.gd" id="1_8fccx"]
+[ext_resource type="Texture2D" uid="uid://b4ui2jq501dgm" path="res://assets/icon.svg" id="1_xu144"]
+[ext_resource type="Script" uid="uid://dyhed1d16i2e2" path="res://scripts/state_machine.gd" id="2_ftuji"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ottur"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=773733876]
+script = ExtResource("1_8fccx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1096530335]
+shape = SubResource("RectangleShape2D_ottur")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1436608689]
+scale = Vector2(0.14313133, 0.13972045)
+texture = ExtResource("1_xu144")
+
+[node name="StateMachine" type="Node" parent="." unique_id=23533493]
+script = ExtResource("2_ftuji")
+
+[node name="Idle" type="Node" parent="StateMachine" unique_id=1094225276]
+
+[node name="Attack" type="Node" parent="StateMachine" unique_id=168993852]
+
+[node name="Follow" type="Node" parent="StateMachine" unique_id=2064246764]

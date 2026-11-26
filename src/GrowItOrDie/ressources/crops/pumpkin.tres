@@ -1,7 +1,14 @@
 [gd_resource type="Resource" script_class="CropData" format=3 uid="uid://df7h43ftdm8hw"]
 
-[ext_resource type="Script" uid="uid://dffo03qt27rgp" path="res://scenes/crops/crop_data.gd" id="1_oug3e"]
+[ext_resource type="Resource" uid="uid://efjqfy7r58ea" path="res://ressources/inventory/seedPumpkin.tres" id="1_gq5sw"]
+[ext_resource type="Script" uid="uid://dffo03qt27rgp" path="res://scripts/crops/crop_data.gd" id="1_oug3e"]
+[ext_resource type="Texture2D" uid="uid://dvfl240o3sxb3" path="res://assets/sprite/crops/full_spritesheets/cozy_harvest_complete_sheet.png" id="2_m5hge"]
+[ext_resource type="Resource" uid="uid://d1ldpupdb45c0" path="res://ressources/inventory/pumpkinObject.tres" id="2_rbtrl"]
 
 [resource]
 script = ExtResource("1_oug3e")
 nom = "pumpkin"
+spritesheet = ExtResource("2_m5hge")
+nb_stades = 5
+graine = ExtResource("1_gq5sw")
+recolte = ExtResource("2_rbtrl")
