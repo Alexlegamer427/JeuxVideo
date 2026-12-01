@@ -11,7 +11,7 @@ extends Control
 @export var couleur_ennemi := Color(1, 0.2, 0.2)
 @export var taille_icone := 6.0
 
-var icones: Dictionary = {}   # ennemi -> Polygon2D
+var icones: Dictionary = {} 
 
 func _ready() -> void:
 	if map:
@@ -38,11 +38,9 @@ func _process(_delta: float) -> void:
 	_maj_icones_ennemis()
 
 func _maj_icones_ennemis() -> void:
-	# une icône pour chaque nouvel ennemi
 	for e in get_tree().get_nodes_in_group("ennemis"):
 		if not icones.has(e):
 			icones[e] = _creer_icone()
-	# mise à jour des positions, et nettoyage des morts
 	for e in icones.keys():
 		var icone: Polygon2D = icones[e]
 		if not is_instance_valid(e) or not e.is_in_group("ennemis"):
@@ -56,7 +54,7 @@ func _creer_icone() -> Polygon2D:
 	var r := taille_icone / 2.0
 	p.polygon = PackedVector2Array([Vector2(-r, -r), Vector2(r, -r), Vector2(r, r), Vector2(-r, r)])
 	p.color = couleur_ennemi
-	p.visibility_layer = 2        # la couche que le minimap affiche
+	p.visibility_layer = 2       
 	racine_icones.add_child(p)
 	return p
 

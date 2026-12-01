@@ -59,7 +59,7 @@ func subir_degats(n: int) -> void:
 	create_tween().tween_property(self, "modulate", Color.WHITE, 0.2)
 
 func mourir() -> void:
-	remove_from_group("ennemis")        # n'est plus compté par le spawner
+	remove_from_group("ennemis")       
 	set_physics_process(false)
 	$StateMachine.process_mode = Node.PROCESS_MODE_DISABLED
 	$CollisionShape2D.set_deferred("disabled", true)
