@@ -2,6 +2,8 @@ extends Node2D
 class_name Crops
 
 @onready var sprite: Sprite2D = $CropSprite
+@export var vie_max: int = 5
+var vie: int
 
 var data: CropData
 var nb_stades: int
@@ -15,12 +17,11 @@ func init(p_data: CropData) -> void:
 	nb_stades = data.nb_stades
 	duree_stade = randf_range(data.duree_min, data.duree_max)
 	_actualiser_sprite()
-	print("texture : ", sprite.texture)
-	if sprite.texture:
-		print("taille image : ", sprite.texture.get_size())
-	print("region : ", sprite.region_rect)
-	print("offset : ", sprite.offset, " | visible : ", sprite.visible)
-	print("position globale : ", global_position)
+
+func _ready() -> void:
+	add_to_group("plantes")
+	vie = vie_max
+
 
 func _actualiser_sprite() -> void:
 	var t = data.cell_size
@@ -45,3 +46,11 @@ func _process(delta: float) -> void:
 
 func est_mature() -> bool:
 	return stade >= nb_stades - 1
+	
+
+func subir_degats(n: int) -> void:
+	vie -= n
+	modulate = Color(1, 0.5, 0.5)  
+	create_tween().tween_property(self, "modulate", Color.WHITE, 0.2)
+	if vie <= 0:
+		queue_free()

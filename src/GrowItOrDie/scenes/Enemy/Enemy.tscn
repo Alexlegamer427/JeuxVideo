@@ -8,6 +8,7 @@
 
 [node name="Enemy" type="CharacterBody2D" unique_id=773733876]
 script = ExtResource("1_8fccx")
+vitesse_marche = 20.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1096530335]
 shape = SubResource("RectangleShape2D_ottur")
@@ -24,3 +25,5 @@ script = ExtResource("2_ftuji")
 [node name="Attack" type="Node" parent="StateMachine" unique_id=168993852]
 
 [node name="Follow" type="Node" parent="StateMachine" unique_id=2064246764]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=743267176]

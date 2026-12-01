@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bcni4w7e1ejau"]
+
+[ext_resource type="Script" uid="uid://oiufawwjgw0d" path="res://scripts/menus/quota_menu.gd" id="1_o0mer"]
+[ext_resource type="Texture2D" uid="uid://dv24net6p08nd" path="res://assets/sprite/menus/Defeat Beneath the Lantern and Skull.png" id="2_o0mer"]
+
+[node name="LoseMenu" type="Control" unique_id=1869696825]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o0mer")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1441498079]
+layout_mode = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_o0mer")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=303654459]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 69.0
+offset_right = 12.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=151509012]
+layout_mode = 2
+
+[node name="Titre" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2023342633]
+layout_mode = 2
+
+[node name="Reload" type="Button" parent="CenterContainer/VBoxContainer" unique_id=717241304]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Recommencer"
+
+[node name="Menu" type="Button" parent="CenterContainer/VBoxContainer" unique_id=493874050]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Menu principal"

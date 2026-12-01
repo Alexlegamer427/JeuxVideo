@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c00olyb30ia5q" path="res://scripts/menus/main_menu.gd" id="1_ovrgc"]
 [ext_resource type="Texture2D" uid="uid://do8q07m884ern" path="res://assets/sprite/menus/Cavebound Adventurer_ Racing Against Time.png" id="1_xqga4"]
-[ext_resource type="LabelSettings" uid="uid://kf2bjjs8nmd" path="res://ressources/labels/Title_label.tres" id="3_2o76q"]
+[ext_resource type="Texture2D" uid="uid://1blvf3yviw4y" path="res://assets/sprite/menus/bria-rmbg3-cutout.png" id="3_2o76q"]
 
 [node name="MainMenu" type="Control" unique_id=502064751]
 layout_mode = 3
@@ -24,26 +24,30 @@ texture = ExtResource("1_xqga4")
 expand_mode = 5
 stretch_mode = 5
 
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=606560280]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 189.0
+offset_right = 711.0
+offset_bottom = 381.0
+scale = Vector2(0.6188371, 0.6562456)
+texture = ExtResource("3_2o76q")
+
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1327048396]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 141.0
-offset_top = 230.0
-offset_right = -677.0
-offset_bottom = -210.0
+offset_left = 138.0
+offset_top = 304.0
+offset_right = -680.0
+offset_bottom = -136.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1874402622]
 layout_mode = 2
 theme_override_constants/separation = 15
-
-[node name="Titre" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1512344157]
-layout_mode = 2
-text = "Grow It Or Die"
-label_settings = ExtResource("3_2o76q")
 
 [node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=876467708]
 unique_name_in_owner = true

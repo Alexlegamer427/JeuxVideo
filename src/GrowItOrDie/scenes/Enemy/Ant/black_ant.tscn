@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://c8o2fudlxp564"]
+
+[ext_resource type="Script" uid="uid://200gwrb2b1sa" path="res://scripts/enemy/enemy.gd" id="1_opdkw"]
+[ext_resource type="PackedScene" uid="uid://bhvvx3l7mh3mr" path="res://scenes/crops/pickup/pickup.tscn" id="2_p7gqy"]
+[ext_resource type="Script" uid="uid://b82lr7gpupx6k" path="res://scripts/inventory/item/itemData.gd" id="3_i6rje"]
+[ext_resource type="Resource" uid="uid://efjqfy7r58ea" path="res://ressources/inventory/seedPumpkin.tres" id="4_5hw40"]
+[ext_resource type="Resource" uid="uid://bx45sfdrb6xif" path="res://ressources/inventory/seedEggplant.tres" id="5_8qwjv"]
+[ext_resource type="Resource" uid="uid://cpsy7oiq4cdxl" path="res://ressources/inventory/seedBeet.tres" id="6_w0f65"]
+[ext_resource type="Texture2D" uid="uid://bc02odpaxugio" path="res://assets/sprite/ennemi/ants_sprite_sheet/ants_sprite_sheet/5/ant-Sheet.png" id="7_opdkw"]
+[ext_resource type="Script" uid="uid://dyhed1d16i2e2" path="res://scripts/state_machine.gd" id="8_eoyxm"]
+[ext_resource type="Script" uid="uid://csc44ywhv8j4c" path="res://scripts/enemy/enemy_follow_player.gd" id="9_wrxj4"]
+[ext_resource type="Script" uid="uid://b7gb2ffvsrd7a" path="res://scripts/enemy/enemy_wander.gd" id="10_ljxgj"]
+[ext_resource type="Script" uid="uid://bumehfl4fvg3" path="res://scripts/enemy/enemy_attack.gd" id="11_c3vld"]
+[ext_resource type="Script" uid="uid://b7nuofb5pbk3w" path="res://scripts/enemy/enemy_follow_plant.gd" id="12_8u6fe"]
+[ext_resource type="Script" uid="uid://dfwov88j1bkuj" path="res://scripts/enemy/enemy_idle.gd" id="13_7x7lj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ottur"]
+size = Vector2(32, 25)
+
+[sub_resource type="Animation" id="Animation_nk4ma"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+
+[sub_resource type="Animation" id="Animation_pnf3y"]
+resource_name = "left_follow_plant"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.26666668),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [4, 5, 6]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nk4ma"]
+_data = {
+&"RESET": SubResource("Animation_nk4ma"),
+&"left_follow_plant": SubResource("Animation_pnf3y")
+}
+
+[node name="black_ant" type="CharacterBody2D" unique_id=773733876]
+script = ExtResource("1_opdkw")
+vitesse_course = 40.0
+rayon_perte_joueur = 80.0
+rayon_detection_plante = 120.0
+scene_drop = ExtResource("2_p7gqy")
+drops_possibles = Array[ExtResource("3_i6rje")]([ExtResource("4_5hw40"), ExtResource("5_8qwjv"), ExtResource("6_w0f65")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1096530335]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_ottur")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1436608689]
+scale = Vector2(0.3, 0.294)
+texture = ExtResource("7_opdkw")
+hframes = 4
+vframes = 5
+frame = 4
+
+[node name="StateMachine" type="Node" parent="." unique_id=23533493]
+script = ExtResource("8_eoyxm")
+
+[node name="FollowPlayer" type="Node" parent="StateMachine" unique_id=1094225276 node_paths=PackedStringArray("enemy")]
+script = ExtResource("9_wrxj4")
+enemy = NodePath("../..")
+
+[node name="Wander" type="Node" parent="StateMachine" unique_id=1603648559 node_paths=PackedStringArray("enemy")]
+script = ExtResource("10_ljxgj")
+enemy = NodePath("../..")
+
+[node name="Attack" type="Node" parent="StateMachine" unique_id=168993852 node_paths=PackedStringArray("enemy")]
+script = ExtResource("11_c3vld")
+enemy = NodePath("../..")
+
+[node name="FollowPlant" type="Node" parent="StateMachine" unique_id=2064246764 node_paths=PackedStringArray("enemy")]
+script = ExtResource("12_8u6fe")
+enemy = NodePath("../..")
+
+[node name="Idle" type="Node" parent="StateMachine" unique_id=1047357657 node_paths=PackedStringArray("enemy")]
+script = ExtResource("13_7x7lj")
+enemy = NodePath("../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=743267176]
+libraries/ = SubResource("AnimationLibrary_nk4ma")

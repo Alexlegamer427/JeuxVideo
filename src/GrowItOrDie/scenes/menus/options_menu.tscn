@@ -7,3 +7,26 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1617819993]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=304813995]
+layout_mode = 2
+
+[node name="HSlider" type="HSlider" parent="Panel/VBoxContainer" unique_id=988712890]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=3804744]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer" unique_id=975780371]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer" unique_id=1261923569]
+layout_mode = 2
+
+[node name="CheckBox" type="CheckBox" parent="Panel/VBoxContainer" unique_id=1991365291]
+layout_mode = 2

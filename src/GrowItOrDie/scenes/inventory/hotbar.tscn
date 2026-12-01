@@ -44,3 +44,9 @@ layout_mode = 2
 
 [node name="Slot" parent="HBoxContainer" unique_id=2013405143 instance=ExtResource("1_rekbt")]
 layout_mode = 2
+
+[node name="Slot7" parent="HBoxContainer" unique_id=789594064 instance=ExtResource("1_rekbt")]
+layout_mode = 2
+
+[node name="Slot8" parent="HBoxContainer" unique_id=2036343560 instance=ExtResource("1_rekbt")]
+layout_mode = 2

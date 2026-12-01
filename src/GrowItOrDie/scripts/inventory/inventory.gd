@@ -3,11 +3,10 @@ extends Resource
 
 signal contenu_change
 
-var items: Dictionary = {}  # ItemData -> int
+var items: Dictionary = {} 
 
 func ajouter(item: ItemData, quantite: int = 1) -> void:
 	if item == null:
-		push_warning("ajouter() appelé avec un item nul")
 		return
 	items[item] = items.get(item, 0) + quantite
 	contenu_change.emit()

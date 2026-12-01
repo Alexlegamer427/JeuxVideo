@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Exigence" format=3 uid="uid://bkbhesam0g5eq"]
+
+[ext_resource type="Script" uid="uid://7m33q4gkx57d" path="res://scripts/exigence/exigence.gd" id="1_3ws8f"]
+[ext_resource type="Resource" uid="uid://d06aw18e8ak5n" path="res://ressources/inventory/eggplantObject.tres" id="1_rsbc2"]
+
+[resource]
+script = ExtResource("1_3ws8f")
+item = ExtResource("1_rsbc2")
+metadata/_custom_type_script = "uid://7m33q4gkx57d"

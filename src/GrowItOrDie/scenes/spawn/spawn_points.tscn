@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d1k1j0q1on8d2"]
+
+[ext_resource type="Script" uid="uid://debu1c1bwmf2r" path="res://scripts/spawns/spawn_points.gd" id="1_gs07c"]
+[ext_resource type="PackedScene" uid="uid://csbekgqxouqub" path="res://scenes/Enemy/Ant/Ant.tscn" id="2_td28g"]
+
+[node name="SpawnPoints" type="Node2D" unique_id=361595519]
+script = ExtResource("1_gs07c")
+scene_ennemi = ExtResource("2_td28g")
+
+[node name="TimerSpawn" type="Timer" parent="." unique_id=1813145484]
+autostart = true
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=842513305]
+
+[node name="Marker2D2" type="Marker2D" parent="." unique_id=823618987]
+
+[node name="Marker2D3" type="Marker2D" parent="." unique_id=846063591]
+
+[connection signal="timeout" from="TimerSpawn" to="." method="_on_timer_spawn_timeout"]

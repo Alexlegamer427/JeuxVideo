@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bhvvx3l7mh3mr"]
+
+[ext_resource type="Script" uid="uid://bkxy607ftsnqr" path="res://scripts/crops/pickup/pickup.gd" id="1_s20r2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cywt2"]
+size = Vector2(10, 9)
+
+[node name="Pickup" type="Area2D" unique_id=1121605499]
+script = ExtResource("1_s20r2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2096581020]
+shape = SubResource("RectangleShape2D_cywt2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2055828169]
+scale = Vector2(0.7, 0.7)

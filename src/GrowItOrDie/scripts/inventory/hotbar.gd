@@ -28,7 +28,6 @@ func rafraichir() -> void:
 	var n := cultures.size()
 	for i in slots.size():
 		if i < n:
-		
 			var graine := cultures[i].graine
 			slots[i].afficher(graine, inventaire.compter(graine))
 		elif i < n * 2:
