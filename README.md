@@ -8,7 +8,8 @@ Dans *Grow It Or Die* qui es en dettes et tu dois la repayer rapidement. Il t'of
 
 ## Concepts utilisés
 
-Les deux fonctionnalités techniques présentées ci-dessous sont la minimap et le système d'agriculture. Elles contribuent directement à l'exploration et à la progression du joueur.
+- la minimap
+- le système d'agriculture
 
 ## 1. Minim​ap
 
