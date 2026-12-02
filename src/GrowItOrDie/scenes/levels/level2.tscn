@@ -3,7 +3,7 @@
 [ext_resource type="TileSet" uid="uid://camw71ewfbowu" path="res://assets/caveTileSet.tres" id="1_e0cvd"]
 [ext_resource type="Script" uid="uid://debu1c1bwmf2r" path="res://scripts/spawns/spawn_points.gd" id="2_71baw"]
 [ext_resource type="PackedScene" uid="uid://c8o2fudlxp564" path="res://scenes/Enemy/Ant/black_ant.tscn" id="3_dj4wq"]
-[ext_resource type="PackedScene" uid="uid://dn4nt3e32sdat" path="res://scenes/porte.tscn" id="4_niitk"]
+[ext_resource type="PackedScene" uid="uid://dn4nt3e32sdat" path="res://scenes/door/porte.tscn" id="4_niitk"]
 [ext_resource type="Script" uid="uid://7m33q4gkx57d" path="res://scripts/exigence/exigence.gd" id="5_dj4wq"]
 [ext_resource type="Resource" uid="uid://dbaia7opanpd1" path="res://ressources/exigences/ePumkin.tres" id="6_k0mew"]
 [ext_resource type="Resource" uid="uid://drpks1ese5yia" path="res://ressources/exigences/eBeet.tres" id="7_b0vvs"]

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://wifnwg7e0qor" path="res://scripts/menus/instruction_menu.gd" id="1_urnqm"]
 [ext_resource type="Texture2D" uid="uid://b8rr7g6tqq7ly" path="res://assets/sprite/menus/ElevenLabs_Background_removal.png" id="2_kj77i"]
 [ext_resource type="FontFile" uid="uid://clwg7hhqfv61c" path="res://assets/font/Fraunces/static/Fraunces_72pt_SuperSoft-Light.ttf" id="2_nmugx"]
-[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_li50a"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/arcade/Arcade.tscn" id="4_li50a"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kj77i"]
 line_spacing = 1.0

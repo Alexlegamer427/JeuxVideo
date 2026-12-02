@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://4jk854ecao2f" path="res://scripts/menus/pause_menu.gd" id="1_fwndu"]
 [ext_resource type="PackedScene" uid="uid://3kryn663uqbx" path="res://scenes/menus/options_menu.tscn" id="2_7unhi"]
-[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="3_gsnt3"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/arcade/Arcade.tscn" id="3_gsnt3"]
 
 [node name="PauseMenu" type="Control" unique_id=191127876]
 process_mode = 3

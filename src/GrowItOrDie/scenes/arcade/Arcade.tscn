@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://4ownlwabhpau"]
+
+[ext_resource type="Script" uid="uid://dq7wgucr5hbj2" path="res://scripts/arcade/arcade.gd" id="1_tp2qo"]
+
+[node name="Managers" type="Node" unique_id=185063460]
+script = ExtResource("1_tp2qo")

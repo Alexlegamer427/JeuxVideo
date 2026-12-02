@@ -35,10 +35,11 @@ func plante_la_plus_proche(rayon: float = INF) -> Node2D:
 			meilleure = p
 	return meilleure
 
-func facing_name() -> String:
-	if abs(facing.x) > abs(facing.y):
-		return "right" if facing.x > 0 else "left"
-	return "down" if facing.y > 0 else "up"
+func facing_name() -> String:	 
+	if facing.x > 0:
+		return "right"
+	else:
+		return "left"
 
 func play_anim(prefix: String) -> void:
 	var ap := get_node_or_null("AnimationPlayer") as AnimationPlayer

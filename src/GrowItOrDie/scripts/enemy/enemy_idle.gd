@@ -2,7 +2,7 @@ class_name EnemyIdle
 extends BaseState
 
 @export var enemy: Enemy
-@export var duree := Vector2(0.5, 1.5)   # temps d'attente avant de se promener
+@export var duree := Vector2(0.5, 1.5) 
 
 var chrono := 0.0
 

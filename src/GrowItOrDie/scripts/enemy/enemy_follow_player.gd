@@ -5,7 +5,7 @@ extends BaseState
 
 func enter() -> void:
 	enemy.cible = enemy.joueur
-	enemy.play_anim("run")
+	enemy.play_anim("walk")
 
 func handle_inputs(_e: InputEvent) -> void: pass
 func update(_d: float) -> void: pass

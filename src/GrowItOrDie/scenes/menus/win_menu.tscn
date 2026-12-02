@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://d2mmfqvm1ceir" path="res://assets/sprite/menus/Triumphant Harvest Victory.png" id="1_hadx3"]
 [ext_resource type="Script" uid="uid://gcfs2m552n0i" path="res://scripts/menus/win_menu.gd" id="1_nlpyu"]
 [ext_resource type="PackedScene" uid="uid://3kryn663uqbx" path="res://scenes/menus/options_menu.tscn" id="3_mp05h"]
-[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_h5r23"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/arcade/Arcade.tscn" id="4_h5r23"]
 
 [node name="WinMenu" type="Control" unique_id=1869696825]
 layout_mode = 3

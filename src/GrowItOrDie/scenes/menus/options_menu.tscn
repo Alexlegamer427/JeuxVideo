@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://devxmx2anydx6" path="res://scripts/menus/options_menu.gd" id="1_bp0ux"]
 [ext_resource type="PackedScene" uid="uid://cf71hf3a800ub" path="res://scenes/menus/instruction_menu.tscn" id="2_60mby"]
 [ext_resource type="Texture2D" uid="uid://b8rr7g6tqq7ly" path="res://assets/sprite/menus/ElevenLabs_Background_removal.png" id="2_ohqpn"]
-[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_3aff8"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/arcade/Arcade.tscn" id="4_3aff8"]
 
 [node name="OptionsMenu" type="Control" unique_id=1764673996]
 z_index = 15
