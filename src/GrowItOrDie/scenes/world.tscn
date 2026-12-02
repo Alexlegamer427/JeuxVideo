@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://lhaqtjfjiycc" path="res://scenes/levels/level_test.tscn" id="15_dss4m"]
 [ext_resource type="PackedScene" uid="uid://3kryn663uqbx" path="res://scenes/menus/options_menu.tscn" id="17_lakw3"]
 [ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/arcade/Arcade.tscn" id="19_pm21f"]
+[ext_resource type="PackedScene" uid="uid://caq46wc1fph2a" path="res://scenes/cursor.tscn" id="20_2lf6f"]
 
 [node name="World" type="Node2D" unique_id=1417169835]
 script = ExtResource("1_71j4m")
@@ -64,3 +65,5 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0)
+
+[node name="Cursor" parent="." unique_id=485562938 instance=ExtResource("20_2lf6f")]
