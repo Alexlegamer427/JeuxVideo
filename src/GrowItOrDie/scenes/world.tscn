@@ -15,8 +15,10 @@
 [ext_resource type="Resource" uid="uid://bx45sfdrb6xif" path="res://ressources/inventory/seedEggplant.tres" id="9_jhx03"]
 [ext_resource type="Resource" uid="uid://efjqfy7r58ea" path="res://ressources/inventory/seedPumpkin.tres" id="10_o8fc1"]
 [ext_resource type="PackedScene" uid="uid://bppbqq3yccyds" path="res://scenes/inventory/hotbar.tscn" id="13_xo05s"]
-[ext_resource type="PackedScene" uid="uid://bfq5bms56h3ay" path="res://scenes/healthbar.tscn" id="14_lakw3"]
+[ext_resource type="PackedScene" uid="uid://bfq5bms56h3ay" path="res://scenes/healthBar/healthbar.tscn" id="14_lakw3"]
 [ext_resource type="PackedScene" uid="uid://lhaqtjfjiycc" path="res://scenes/level_test.tscn" id="15_dss4m"]
+[ext_resource type="PackedScene" uid="uid://3kryn663uqbx" path="res://scenes/menus/options_menu.tscn" id="17_lakw3"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="19_pm21f"]
 
 [node name="World" type="Node2D" unique_id=1417169835]
 script = ExtResource("1_71j4m")
@@ -40,12 +42,15 @@ player = NodePath("../../Player")
 
 [node name="Healthbar" parent="UI" unique_id=1636772743 instance=ExtResource("14_lakw3")]
 
+[node name="OptionsMenu" parent="UI" unique_id=1764673996 instance=ExtResource("17_lakw3")]
+visible = false
+
 [node name="LevelContainer" type="Node2D" parent="." unique_id=2112153099]
 
 [node name="Player" parent="." unique_id=2134729443 instance=ExtResource("1_nnsk1")]
 position = Vector2(550, 334)
 
-[node name="Managers" type="Node" parent="." unique_id=616300667]
+[node name="Managers" parent="." unique_id=185063460 instance=ExtResource("19_pm21f")]
 
 [node name="Transition" type="CanvasLayer" parent="." unique_id=1055194212]
 layer = 10

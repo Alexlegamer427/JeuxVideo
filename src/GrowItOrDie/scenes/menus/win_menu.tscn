@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://d2mmfqvm1ceir" path="res://assets/sprite/menus/Triumphant Harvest Victory.png" id="1_hadx3"]
 [ext_resource type="Script" uid="uid://gcfs2m552n0i" path="res://scripts/menus/win_menu.gd" id="1_nlpyu"]
+[ext_resource type="PackedScene" uid="uid://3kryn663uqbx" path="res://scenes/menus/options_menu.tscn" id="3_mp05h"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_h5r23"]
 
 [node name="WinMenu" type="Control" unique_id=1869696825]
 layout_mode = 3
@@ -67,3 +69,10 @@ layout_mode = 2
 [node name="ClassementLabel" type="Label" parent="CenterContainer2/VBoxContainer" unique_id=1631229539]
 unique_name_in_owner = true
 layout_mode = 2
+
+[node name="OptionsMenu" parent="." unique_id=1764673996 instance=ExtResource("3_mp05h")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Managers" parent="." unique_id=185063460 instance=ExtResource("4_h5r23")]

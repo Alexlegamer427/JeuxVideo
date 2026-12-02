@@ -5,7 +5,7 @@ const FICHIER := "leaderboard.tres"
 const MAX_ENTREES := 10
 
 var temps := 0.0
-var dernier_temps := 0.0        # temps de la dernière partie terminée
+var dernier_temps := 0.0        
 var en_cours := false
 var classement := LeaderboardData.new()
 
@@ -30,7 +30,6 @@ func formater(t: float) -> String:
 	var centiemes := floori(fmod(t, 1.0) * 100.0)
 	return "%02d:%02d.%02d" % [minutes, secondes, centiemes]
 
-# Renvoie le rang (1 = meilleur), ou -1 si hors du top
 func ajouter_score(nom: String, p_temps: float) -> int:
 	var e := ScoreEntry.new(nom, p_temps)
 	e.date = Time.get_date_string_from_system()

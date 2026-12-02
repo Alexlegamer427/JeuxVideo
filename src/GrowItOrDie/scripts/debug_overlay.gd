@@ -61,7 +61,7 @@ func _draw_debug() -> void:
 			cs.shape.draw(canvas.get_canvas_item(), COLLISION_COLOR)
 	canvas.draw_set_transform_matrix(Transform2D.IDENTITY)
 
-
+	@warning_ignore("shadowed_variable")
 	var player := _player()
 	if player:
 		var start := to_screen * player.global_position

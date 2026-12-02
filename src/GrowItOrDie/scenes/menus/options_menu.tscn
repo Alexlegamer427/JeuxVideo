@@ -1,32 +1,76 @@
 [gd_scene format=3 uid="uid://3kryn663uqbx"]
 
+[ext_resource type="Script" uid="uid://devxmx2anydx6" path="res://scripts/menus/options_menu.gd" id="1_bp0ux"]
+[ext_resource type="PackedScene" uid="uid://cf71hf3a800ub" path="res://scenes/menus/instruction_menu.tscn" id="2_60mby"]
+[ext_resource type="Texture2D" uid="uid://b8rr7g6tqq7ly" path="res://assets/sprite/menus/ElevenLabs_Background_removal.png" id="2_ohqpn"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_3aff8"]
+
 [node name="OptionsMenu" type="Control" unique_id=1764673996]
+z_index = 15
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_bp0ux")
 
-[node name="Panel" type="PanelContainer" parent="." unique_id=1617819993]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1495937699]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ohqpn")
+expand_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=304813995]
+[node name="CenterContainer" type="CenterContainer" parent="TextureRect" unique_id=546789660]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.5
+offset_top = -87.5
+offset_right = 69.5
+offset_bottom = 87.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/CenterContainer" unique_id=304813995]
 layout_mode = 2
 
-[node name="HSlider" type="HSlider" parent="Panel/VBoxContainer" unique_id=988712890]
+[node name="Title" type="Label" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=975780371]
 layout_mode = 2
+text = "Options"
+horizontal_alignment = 1
 
-[node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=3804744]
+[node name="VolumeLabel" type="Label" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=3804744]
 layout_mode = 2
+text = "Volume :"
 
-[node name="Label2" type="Label" parent="Panel/VBoxContainer" unique_id=975780371]
+[node name="VolumeSlider" type="HSlider" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=988712890]
+unique_name_in_owner = true
 layout_mode = 2
+max_value = 1.0
+step = 0.05
 
-[node name="Button" type="Button" parent="Panel/VBoxContainer" unique_id=1261923569]
+[node name="InstructionButton" type="Button" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=1261923569]
+unique_name_in_owner = true
 layout_mode = 2
+text = "Instructions"
 
-[node name="CheckBox" type="CheckBox" parent="Panel/VBoxContainer" unique_id=1991365291]
+[node name="BackButton" type="Button" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=1297423672]
+unique_name_in_owner = true
 layout_mode = 2
+text = "Retour"
+
+[node name="InstructionMenu" parent="." unique_id=662920321 instance=ExtResource("2_60mby")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Managers" parent="." unique_id=185063460 instance=ExtResource("4_3aff8")]

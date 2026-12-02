@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://cf71hf3a800ub"]
+
+[ext_resource type="Script" uid="uid://wifnwg7e0qor" path="res://scripts/menus/instruction_menu.gd" id="1_urnqm"]
+[ext_resource type="Texture2D" uid="uid://b8rr7g6tqq7ly" path="res://assets/sprite/menus/ElevenLabs_Background_removal.png" id="2_kj77i"]
+[ext_resource type="FontFile" uid="uid://clwg7hhqfv61c" path="res://assets/font/Fraunces/static/Fraunces_72pt_SuperSoft-Light.ttf" id="2_nmugx"]
+[ext_resource type="PackedScene" uid="uid://4ownlwabhpau" path="res://scenes/Arcade.tscn" id="4_li50a"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kj77i"]
+line_spacing = 1.0
+font = ExtResource("2_nmugx")
+font_size = 10
+
+[node name="InstructionMenu" type="Control" unique_id=1764673996]
+z_index = 15
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_urnqm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1841017672]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kj77i")
+expand_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="TextureRect" unique_id=546789660]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -362.0
+offset_top = -163.5
+offset_right = 362.0
+offset_bottom = 163.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.85943407, 1.0947886)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/CenterContainer" unique_id=304813995]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=975780371]
+layout_mode = 2
+text = "Instruction"
+horizontal_alignment = 1
+
+[node name="Instruction" type="Label" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=3804744]
+layout_mode = 2
+text = "OBJECTIF
+Plante des graines, récolte tes cultures, 
+puis apporte-les à la porte pour passer au niveau suivant. 
+Le compteur près de la porte (ex. 3/5) montre ce qu'il te faut, et il devient vert quand c'est bon. 
+Finis tous les niveaux le plus vite possible : ton temps peux aller sur le classement.
+
+CONTRÔLES
+Déplacement : W A S D ou flèches
+Attaquer : J , clic gauche ou X
+Planter / récolter : clic droit sur la case visée ou A
+Changer de graine : Q / E ou L1/R1
+Pause : Échap ou P ou
+
+CONSEILS
+- Tu commences avec 5 graines de chaque sorte.
+- Tu ne peux planter que sur le sol cultivable.
+- Une plante ne se récolte que quand elle est mûre.
+- Les fourmis attaquent toi ET tes plantes. Protège tes cultures.
+- Si tu meurs, tu recommences du début."
+label_settings = SubResource("LabelSettings_kj77i")
+
+[node name="BacksButton" type="Button" parent="TextureRect/CenterContainer/VBoxContainer" unique_id=1261923569]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Retour"
+
+[node name="Managers" parent="." unique_id=185063460 instance=ExtResource("4_li50a")]

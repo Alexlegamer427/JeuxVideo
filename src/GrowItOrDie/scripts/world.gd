@@ -27,13 +27,31 @@ func _ready() -> void:
 	player.vie_changee.connect(func(v, _m): barre_vie.current_health = v)
 	player.mort.connect(_on_joueur_mort)
 	charger_niveau(0, false)
-	
-func _process(_delta: float) -> void:
-	pass
 
+func _process(delta: float) -> void:
+	var mouse_speed := 800.0 
+	var mouse_pos := get_viewport().get_mouse_position()
+	var mouse_move := Vector2.ZERO
+
+	if Input.is_action_pressed("mouse_right"):
+		mouse_move.x += 1.0
+	if Input.is_action_pressed("mouse_left"):
+		mouse_move.x -= 1.0
+	if Input.is_action_pressed("mouse_down"):
+		mouse_move.y += 1.0
+	if Input.is_action_pressed("mouse_up"):
+		mouse_move.y -= 1.0
+
+	if mouse_move != Vector2.ZERO:
+		mouse_pos += mouse_move.normalized() * mouse_speed * delta
+		var rect := get_viewport().get_visible_rect().size
+		mouse_pos = mouse_pos.clamp(Vector2.ZERO, rect)
+		get_viewport().warp_mouse(mouse_pos)
+		
 
 func cellule_depuis_monde(pos_world: Vector2) -> Vector2i:
 	return map.local_to_map(map.to_local(pos_world))
+	
 
 func planter(pos_world: Vector2) -> void:
 	var cellule := cellule_depuis_monde(pos_world)
@@ -43,7 +61,6 @@ func planter(pos_world: Vector2) -> void:
 	if plantes.has(cellule) and is_instance_valid(plantes[cellule]):
 		return
 	if not inventaire.retirer(culture_choisie.graine):
-		print("plus de graines de ", culture_choisie.nom)
 		return
 	var plante := scene_plante.instantiate() as Crops
 	plante.position = map.map_to_local(cellule)

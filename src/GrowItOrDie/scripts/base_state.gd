@@ -1,7 +1,7 @@
 @abstract class_name BaseState
 extends Node
 
-# Signal pour annoncer un changement d’état
+@warning_ignore("unused_signal")
 signal Transitioned
 
 @abstract func handle_inputs(input_event: InputEvent) -> void
